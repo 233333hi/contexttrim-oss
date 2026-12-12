@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contexttrim-oss"
+version = "1.0.0"
+description = "Offline AST-aware repo context packer, exact token-budget knapsack ranker and 7-class pre-LLM secret scrubber (100% pure Python stdlib)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://caliperdev.site/playgrounds/contexttrim_live_sandbox.html"
+DevTools = "https://caliperdev.site/devtools.html"
+Repository = "https://github.com/233333hi/contexttrim-oss"
+
+[project.scripts]
+contexttrim-oss = "contexttrim_oss.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["contexttrim_oss*"]
